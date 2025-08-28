@@ -1,0 +1,6 @@
+# Wi-Fi Network Scanner - Optional Dependencies
+# The main scanner.py script works with built-in system tools (netsh, nmcli, iwlist)
+# No external packages are required for scanner.py
+
+# Optional: install if you want to use pywifi_example.py
+pywifi>=1.1.9
